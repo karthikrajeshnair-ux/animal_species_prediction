@@ -2,8 +2,7 @@
 
 🚀 A fast and lightweight Machine Learning web app built using **Streamlit** that predicts animal species based on physical and biological features.
 
-LIVE LINK : https://animalspeciesprediction-em5icb5wmcujmqfztmazkt.streamlit.app/
-
+LIVE LINK : https://animalspeciesprediction-2uku8mt2a9qddidphbrcsy.streamlit.app/
 ---
 
 ## 📌 Project Overview
